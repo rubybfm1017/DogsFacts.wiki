@@ -1,0 +1,1 @@
+Project will display characteristics for breeds of dogs. Users can click on any breed of dogs and the graph render with the facts of each category.
