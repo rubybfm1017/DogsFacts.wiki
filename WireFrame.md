@@ -1,1 +1,1 @@
-![wireframe](images/wireframe.png)
+![](https://github.com/rubybfm1017/DogsFacts/blob/main/images/wireframe.png)!
